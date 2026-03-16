@@ -1,0 +1,182 @@
+.grocery-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.grocery-page h1 {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.error-message {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #c33;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #666;
+}
+
+.empty-state svg {
+  margin-bottom: 1rem;
+  color: #999;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.empty-state a {
+  color: #2196f3;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.empty-state a:hover {
+  text-decoration: underline;
+}
+
+/* Controls */
+.grocery-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  background-color: #2196f3;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #0b7dda;
+}
+
+/* Categories */
+.grocery-category {
+  margin-bottom: 2.5rem;
+}
+
+.grocery-category h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.grocery-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Grocery items */
+.grocery-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.grocery-item:hover {
+  background-color: #fafafa;
+}
+
+.grocery-item:last-child {
+  border-bottom: none;
+}
+
+.grocery-item input[type='checkbox'] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  margin-top: 0.25rem;
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+  accent-color: #4caf50;
+}
+
+.grocery-item label {
+  flex: 1;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333;
+  word-break: break-word;
+  user-select: none;
+}
+
+/* Checked item styling */
+.grocery-item.checked label {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .grocery-page {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .grocery-page h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .grocery-controls {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .grocery-item {
+    padding: 0.625rem 0;
+  }
+
+  .grocery-item input[type='checkbox'] {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+
+  .grocery-item label {
+    font-size: 0.95rem;
+  }
+}
